@@ -2,10 +2,14 @@ import Image from "next/image";
 
 const images = [
   "/images/marquee-1.jpg",
-  "/images/marquee-2.png",
-  "/images/marquee-3.png",
-  "/images/marquee-4.png",
-  "/images/marquee-5.png",
+  "/images/marquee-2.jpg",
+  "/images/marquee-3.jpg",
+  "/images/marquee-4.jpg",
+  "/images/marquee-5.jpg",
+  "/images/marquee-6.jpg",
+  "/images/marquee-7.jpg",
+  "/images/marquee-8.jpg",
+  "/images/marquee-9.jpg",
 ];
 
 const track = [...images, ...images];
@@ -48,7 +52,7 @@ export default function ImageMarquee() {
                 src={src}
                 alt=""
                 fill
-                className="object-cover"
+                className="object-cover grayscale"
                 sizes="380px"
               />
             </div>

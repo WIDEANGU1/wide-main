@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // A stray lockfile in the home folder confused root detection; pin it here.
+  turbopack: { root: process.cwd() },
   images: {
     // Default only allows q=75; the hero mesh texture uses a lower quality
     // since it's a decorative background at 40% opacity.

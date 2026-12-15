@@ -68,7 +68,7 @@ body {
 
 .animate-marquee {
   width: max-content;
-  animation: marquee-scroll 30s linear infinite;
+  animation: marquee-scroll 54s linear infinite;
 }
 
 /* Scroll reveal — generic fade + rise, used site-wide via <Reveal>. */
