@@ -3,17 +3,32 @@ import type { CSSProperties } from "react";
 import CarouselDots from "./CarouselDots";
 import Reveal from "./Reveal";
 
-const CARD = {
-  eyebrow: "Use case 01 · Clients",
-  title: "A client finds and hires a photographer",
-  body: "Clients can search verified photographers for weddings, corporate events, birthdays, product shoots, portraits, and personal moments by location, style, budget, rating, and availability.",
-};
-
-const cards = [CARD, CARD, CARD, CARD];
+const cards = [
+  {
+    eyebrow: "Clients",
+    title: "A client finds and hires a photographer",
+    body: "Clients can search verified photographers for weddings, corporate events, birthdays, product shoots, portraits, and personal moments by location, style, budget, rating, and availability.",
+  },
+  {
+    eyebrow: "Agencies",
+    title: "An agency staffs an entire event crew",
+    body: "Agencies can browse and book multiple creatives for large-scale projects, manage team assignments, and coordinate schedules all in one place.",
+  },
+  {
+    eyebrow: "Creatives",
+    title: "A creative builds their portfolio and gets booked",
+    body: "Photographers, videographers, and other creatives can showcase their work, set their rates, and get discovered by clients who need their exact skill set.",
+  },
+  {
+    eyebrow: "Event Planners",
+    title: "An event planner locks in vendors early",
+    body: "Event planners can secure creatives months in advance, compare quotes side by side, and keep every booking organised under one dashboard.",
+  },
+];
 
 const mulish: CSSProperties = { fontFamily: "var(--font-mulish)" };
 
-function UseCaseCard() {
+function UseCaseCard({ eyebrow, title, body }: { eyebrow: string; title: string; body: string }) {
   return (
     <div
       className="flex w-full max-w-[280px] flex-col items-center justify-center gap-[11px] rounded-[12px] bg-[#101214] px-[24px] py-[40px] transition-all duration-300 hover:-translate-y-1 hover:bg-[#16191c] hover:shadow-[0_20px_40px_-15px_rgba(253,95,0,0.25)] lg:w-[285px] lg:max-w-none"
@@ -23,20 +38,20 @@ function UseCaseCard() {
         className="w-full font-bold uppercase text-[#fd5f00]"
         style={{ ...mulish, fontSize: "14px", lineHeight: 1.44 }}
       >
-        {CARD.eyebrow}
+        {eyebrow}
       </p>
       <div className="flex w-full flex-col gap-[13.311px] lg:h-[219px]">
         <h3
           className="font-bold text-white lg:w-[232px]"
           style={{ ...mulish, fontSize: "20px", lineHeight: 1.44 }}
         >
-          {CARD.title}
+          {title}
         </h3>
         <p
           className="text-[#a7a8a9]"
           style={{ ...mulish, fontSize: "14px", lineHeight: 1.55 }}
         >
-          {CARD.body}
+          {body}
         </p>
       </div>
     </div>
@@ -158,13 +173,13 @@ export default function UseCases() {
 
         {/* Mobile: one card as a carousel slide. Desktop: 2x2 grid. */}
         <Reveal className="mt-[80px] flex w-full flex-col items-center gap-[16px] lg:hidden">
-          <UseCaseCard />
+          <UseCaseCard {...cards[0]} />
           <CarouselDots count={4} size={6.169} />
         </Reveal>
         <div className="hidden gap-[16px] sm:grid-cols-2 lg:grid lg:w-[586px] lg:shrink-0">
-          {cards.map((_, i) => (
-            <Reveal key={i} delay={i * 90}>
-              <UseCaseCard />
+          {cards.map((card, i) => (
+            <Reveal key={card.eyebrow} delay={i * 90}>
+              <UseCaseCard {...card} />
             </Reveal>
           ))}
         </div>
