@@ -5,11 +5,11 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const links = [
-  { label: "Company", href: "#about", dropdown: true },
+  { label: "Company", href: "#how-it-works", dropdown: true },
   { label: "Solutions", href: "#features", dropdown: true },
-  { label: "Categories", href: "#" },
-  { label: "Pricing", href: "#" },
-  { label: "Contact Us", href: "#footer" },
+  { label: "Categories", href: "#creatives" },
+  { label: "Pricing", href: "#for-creatives" },
+  { label: "Contact Us", href: "#download" },
 ];
 
 const SCROLL_DURATION = 1500;

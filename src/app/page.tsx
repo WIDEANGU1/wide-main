@@ -41,7 +41,7 @@ export default function Home() {
         <TrustSection />
         <UseCases />
         <PayoutSection />
-        <Testimonials />
+        {/* <Testimonials /> */}
         {/* Mobile repeats the store badges between the stories and the FAQ
             (6665:14225) — laid out horizontally to match AppShowcase. */}
         <div className="flex justify-center px-6 pb-[111px] pt-20 lg:hidden">

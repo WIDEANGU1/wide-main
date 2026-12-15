@@ -12,7 +12,7 @@ const label = {
  */
 export default function CtaButtons() {
   return (
-    <div className="flex items-center">
+    <div className="flex items-center gap-4">
       <GetStartedButton mobileArrow={false} />
 
       {/* Mobile keeps only the gradient pill (6671:17056) */}
