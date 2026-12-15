@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const words = ["Anytime", "Anyday", "Anywhere"];
+const words = ["Photographer", "Videographer", "Creative"];
 
 export default function RotatingWord() {
   const [index, setIndex] = useState(0);

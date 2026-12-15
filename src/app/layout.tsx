@@ -14,7 +14,7 @@ const mulish = Mulish({
 });
 
 export const metadata: Metadata = {
-  title: "WideAngu — Capture Every Moment, Anywhere",
+  title: "WideAngu — From Moments to Masterpieces",
   description:
     "Find professional creatives for weddings, portraits, events, and more. Book sessions, communicate directly, and enjoy secure payments with guaranteed stunning results.",
 };

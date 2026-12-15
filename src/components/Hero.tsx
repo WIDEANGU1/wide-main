@@ -3,12 +3,12 @@ import RotatingWord from "./RotatingWord";
 import HeroStoreBadges from "./HeroStoreBadges";
 import GetStartedButton from "./GetStartedButton";
 
-const avatars = [
-  "/images/avatar1.png",
-  "/images/avatar2.png",
-  "/images/avatar3.png",
-  "/images/avatar4.png",
-];
+// const avatars = [
+//   "/images/avatar1.png",
+//   "/images/avatar2.png",
+//   "/images/avatar3.png",
+//   "/images/avatar4.png",
+// ];
 
 export default function Hero() {
   return (
@@ -42,6 +42,7 @@ export default function Hero() {
           height={505}
           sizes="260vw"
           quality={30}
+          loading="eager"
           className="absolute top-0 h-full max-w-none"
           style={{ left: "-55.13%", width: "203.42%" }}
         />
@@ -63,6 +64,7 @@ export default function Hero() {
           height={505}
           sizes="1400px"
           quality={30}
+          loading="eager"
           className="absolute top-0 h-full max-w-none"
           style={{ left: "-55.13%", width: "203.42%" }}
         />
@@ -90,7 +92,7 @@ export default function Hero() {
       </div>
 
       <div className="relative z-10 mx-auto flex max-w-6xl flex-col items-center px-6 text-center [--h1-size:48px] lg:[--h1-size:clamp(1.75rem,4.4vw,4.5rem)]">
-        <div className="mb-6 flex items-center gap-[6.8px] lg:gap-3">
+        {/* <div className="mb-6 flex items-center gap-[6.8px] lg:gap-3">
           <div className="flex items-center">
             {avatars.map((src, i) => (
               <div
@@ -123,13 +125,15 @@ export default function Hero() {
               </a>
             </p>
           </div>
-        </div>
+        </div> */}
 
         <h1
-          className="font-display w-full max-w-[335px] font-bold capitalize leading-[60px] lg:max-w-full lg:leading-tight lg:whitespace-nowrap"
+          className="font-display w-full max-w-[335px] font-bold capitalize leading-[60px] lg:max-w-full lg:leading-tight"
           style={{ fontSize: "var(--h1-size)" }}
         >
-          Capture Every Moment, <RotatingWord />
+          From Moments to Masterpieces
+          <br />
+          Find Your <RotatingWord />
         </h1>
 
         <p
