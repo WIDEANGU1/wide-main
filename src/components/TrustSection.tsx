@@ -6,9 +6,28 @@ import type { CSSProperties } from "react";
 
 const TRACKING = "1.1686px";
 
-const CARD_TITLE = "Platform-enforced price floors.";
-const CARD_BODY =
-  "Every category has a minimum price set by us, not a race-to-the-bottom auction. Creatives can charge above it; you can negotiate up if you want a popular one. Nobody can negotiate down.";
+const trustCards = [
+  {
+    title: "Platform-enforced price floors.",
+    body: "Every category has a minimum price set by us, not a race-to-the-bottom auction. Creatives can charge above it, but nobody can undercut quality by charging less.",
+  },
+  {
+    title: "ID-verified creatives only.",
+    body: "Every creative on WideAngu passes identity verification before they can accept bookings. You always know who you're hiring.",
+  },
+  {
+    title: "Transparent reviews you can trust.",
+    body: "Only clients who completed a booking can leave a review. No fake ratings, no paid testimonials. What you see is what other clients actually experienced.",
+  },
+  {
+    title: "Built-in dispute resolution.",
+    body: "If something goes wrong, our support team steps in to mediate. We review the evidence, hear both sides, and make a fair call so you never have to chase anyone down.",
+  },
+  {
+    title: "Secure payments, zero surprises.",
+    body: "Every transaction runs through our platform. No awkward bank transfers, no cash handoffs. You pay once, we handle the rest, and you get a receipt for everything.",
+  },
+];
 
 const cardBody: CSSProperties = {
   fontFamily: "var(--font-mulish)",
@@ -32,7 +51,7 @@ function LabelChip({ className = "" }: { className?: string }) {
   );
 }
 
-function PriceCard({ wide = false }: { wide?: boolean }) {
+function PriceCard({ wide = false, title, body }: { wide?: boolean; title: string; body: string }) {
   if (wide) {
     return (
       <div className="relative flex h-[264px] w-full max-w-[583px] flex-col justify-center gap-[9.424px] rounded-[11.309px] bg-[#1d1d1d] px-[30.157px] pb-[15.078px] pt-[88px] transition-all duration-300 hover:-translate-y-1 hover:bg-[#232323] hover:shadow-[0_20px_40px_-15px_rgba(253,95,0,0.25)]">
@@ -49,10 +68,10 @@ function PriceCard({ wide = false }: { wide?: boolean }) {
               lineHeight: 1.44,
             }}
           >
-            {CARD_TITLE}
+            {title}
           </h4>
           <p className="text-[#a7a8a9]" style={cardBody}>
-            {CARD_BODY}
+            {body}
           </p>
         </div>
       </div>
@@ -75,10 +94,10 @@ function PriceCard({ wide = false }: { wide?: boolean }) {
               lineHeight: 1.44,
             }}
           >
-            {CARD_TITLE}
+            {title}
           </h4>
           <p className="text-[#a7a8a9]" style={cardBody}>
-            {CARD_BODY}
+            {body}
           </p>
         </div>
       </div>
@@ -280,20 +299,20 @@ export default function TrustSection() {
 
           {/* Mobile: one card as a carousel slide (6673:17351) */}
           <Reveal className="flex flex-col items-center gap-[12px] lg:hidden">
-            <PriceCard />
+            <PriceCard title={trustCards[0].title} body={trustCards[0].body} />
             <CarouselDots count={5} size={6.169} />
           </Reveal>
 
           {/* Desktop: 3-up then 2-up */}
           <div className="hidden flex-col gap-[12px] lg:flex">
             <div className="flex flex-col items-center gap-[12px] lg:flex-row">
-              <Reveal delay={0} className="w-full max-w-[325px] lg:max-w-[385.061px]"><PriceCard /></Reveal>
-              <Reveal delay={80} className="w-full max-w-[325px] lg:max-w-[385.061px]"><PriceCard /></Reveal>
-              <Reveal delay={160} className="w-full max-w-[325px] lg:max-w-[385.061px]"><PriceCard /></Reveal>
+              <Reveal delay={0} className="w-full max-w-[325px] lg:max-w-[385.061px]"><PriceCard title={trustCards[0].title} body={trustCards[0].body} /></Reveal>
+              <Reveal delay={80} className="w-full max-w-[325px] lg:max-w-[385.061px]"><PriceCard title={trustCards[1].title} body={trustCards[1].body} /></Reveal>
+              <Reveal delay={160} className="w-full max-w-[325px] lg:max-w-[385.061px]"><PriceCard title={trustCards[2].title} body={trustCards[2].body} /></Reveal>
             </div>
             <div className="flex flex-col items-center gap-[11.309px] lg:flex-row">
-              <Reveal delay={0} className="w-full max-w-[583px]"><PriceCard wide /></Reveal>
-              <Reveal delay={100} className="w-full max-w-[583px]"><PriceCard wide /></Reveal>
+              <Reveal delay={0} className="w-full max-w-[583px]"><PriceCard wide title={trustCards[3].title} body={trustCards[3].body} /></Reveal>
+              <Reveal delay={100} className="w-full max-w-[583px]"><PriceCard wide title={trustCards[4].title} body={trustCards[4].body} /></Reveal>
             </div>
           </div>
 
