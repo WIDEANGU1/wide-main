@@ -5,9 +5,9 @@ import Reveal from "./Reveal";
 const mulish: CSSProperties = { fontFamily: "var(--font-mulish)" };
 
 const transactions = [
-  { title: "Premium wedding package", meta: "Final release · today", amount: "+₦88,000", tone: "green" },
+  { title: "Premium wedding package", meta: "Final release · today", amount: "+₦312,000", tone: "green" },
   // The orange row is the escrowed one (6671:17155)
-  { title: "Premium wedding package", meta: "In escrow", amount: "+₦88,000", tone: "orange" },
+  { title: "Premium wedding package", meta: "In escrow", amount: "+₦312,000", tone: "orange" },
   { title: "Premium wedding package", meta: "Final release · today", amount: "+₦88,000", tone: "green" },
 ] as const;
 

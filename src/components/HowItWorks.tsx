@@ -65,7 +65,7 @@ export default function HowItWorks() {
             <h2
               className="font-display w-full max-w-[312px] font-bold text-white text-[28px] leading-[1.23] lg:max-w-none lg:whitespace-nowrap lg:text-[48px] lg:leading-[1.19]"
             >
-              From &quot;I need a photographer&quot;
+              From &quot;I need a cinematographer&quot;
               <br />
               to &quot;wow, that was easy&quot;.
             </h2>
@@ -73,9 +73,9 @@ export default function HowItWorks() {
               className="max-w-[274px] text-[#a7a8a9] leading-[1.55] lg:max-w-[532px] lg:leading-[1.63]"
               style={{ fontFamily: "var(--font-mulish)", fontSize: "16px" }}
             >
-              Three simple steps. No back-and-forth WhatsApp messages,{" "}
+              Three simple steps. No back-and-forth WhatsApp messages.{" "}
               <span className="text-[#e17918]">
-                no chasing payments, no surprises.
+                Creatives get paid only after they deliver. Your money is secure until the job is done.
               </span>
             </p>
           </div>

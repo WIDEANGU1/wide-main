@@ -106,7 +106,7 @@ function MobileFooter() {
             JOIN OUR NEWSLETTER
           </h3>
           <p className="text-[#7f828b]" style={linkStyle}>
-            Keep up to date with everything
+            Stay WIDE awake
           </p>
         </div>
 
@@ -330,7 +330,7 @@ export default function Footer() {
               JOIN OUR NEWSLETTER
             </h3>
             <p className="text-[#7f828b]" style={linkStyle}>
-              Keep up to date with everything
+              Stay WIDE awake
             </p>
 
             <form

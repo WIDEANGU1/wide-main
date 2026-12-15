@@ -2,25 +2,25 @@ import Image from "next/image";
 import Glow from "./Glow";
 import Reveal from "./Reveal";
 
-const DESCRIPTION =
-  "This screen presents a curated list of available photographers near the event location, enabling clients to select the photographer that best aligns with their preferences.";
-
 const features = [
   {
     title: "Instant Booking",
-    description: DESCRIPTION,
+    description:
+      "Browse available creatives near you and book a session in minutes. Just pick your date, confirm, and you're all set.",
     image: "/images/feature-phone-1.jpg",
+    width: 1154,
+    height: 2327,
   },
   {
     title: "Verified Creatives",
-    description: DESCRIPTION,
-    image: "/images/feature-phone-2.jpg",
+    description:
+      "Every creative on WideAngu is vetted for quality and professionalism. Browse portfolios, read reviews, and book with confidence knowing you're getting the best.",
+    image: "/images/feature-phone-2.png",
+    width: 1250,
+    height: 2424,
   },
 ];
 
-/* Device renders exported at 4x the 288.41x581.8 Figma frame (6541:28774, 6541:28889) */
-const PHONE_WIDTH = 1154;
-const PHONE_HEIGHT = 2327;
 
 const headingGradient = {
   backgroundImage: "linear-gradient(90deg, #f37e0f 0%, #f52c27 100%)",
@@ -80,8 +80,8 @@ export default function Features() {
           <Image
             src={features[0].image}
             alt={features[0].title}
-            width={PHONE_WIDTH}
-            height={PHONE_HEIGHT}
+            width={features[0].width}
+            height={features[0].height}
             sizes="290px"
             className="absolute left-[46px] top-[122px] w-[288.5px]"
           />
@@ -113,8 +113,8 @@ export default function Features() {
           <Image
             src={features[1].image}
             alt={features[1].title}
-            width={PHONE_WIDTH}
-            height={PHONE_HEIGHT}
+            width={features[1].width}
+            height={features[1].height}
             sizes="290px"
             className="absolute left-[604px] top-[125px] z-10 w-[288.5px]"
           />
@@ -132,8 +132,8 @@ export default function Features() {
             <Image
               src={f.image}
               alt={f.title}
-              width={PHONE_WIDTH}
-              height={PHONE_HEIGHT}
+              width={f.width}
+              height={f.height}
               sizes="194px"
               className="w-[193.23px] max-w-full"
             />

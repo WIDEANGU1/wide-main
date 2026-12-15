@@ -130,7 +130,9 @@ export default function TrustSection() {
             <h2
               className="font-display text-[28px] font-bold leading-[1.19] text-white lg:whitespace-nowrap lg:text-[48px]"
             >
-              Built for people who hate getting burned.
+              Built for people who want confidence
+              <br />
+              in every creative booking.
             </h2>
             <p
               className="text-[#a7a8a9] lg:whitespace-nowrap"
