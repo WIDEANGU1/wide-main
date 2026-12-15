@@ -91,7 +91,7 @@ export default function Hero() {
         />
       </div>
 
-      <div className="relative z-10 mx-auto flex max-w-6xl flex-col items-center px-6 text-center [--h1-size:48px] lg:[--h1-size:clamp(1.75rem,4.4vw,4.5rem)]">
+      <div className="relative z-10 mx-auto flex max-w-6xl flex-col items-center px-6 text-center [--h1-size:32px] lg:[--h1-size:clamp(1.75rem,4.4vw,4.5rem)]">
         {/* <div className="mb-6 flex items-center gap-[6.8px] lg:gap-3">
           <div className="flex items-center">
             {avatars.map((src, i) => (
@@ -128,7 +128,7 @@ export default function Hero() {
         </div> */}
 
         <h1
-          className="font-display w-full max-w-[335px] font-bold capitalize leading-[60px] lg:max-w-full lg:leading-tight"
+          className="font-display w-full font-bold capitalize leading-[1.3] lg:leading-tight"
           style={{ fontSize: "var(--h1-size)" }}
         >
           From Moments to Masterpieces
