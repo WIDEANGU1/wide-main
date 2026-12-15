@@ -59,22 +59,31 @@ const socials = [
   {
     icon: "/images/social-facebook.svg",
     label: "Facebook",
+    href: "#",
     w: 9.375,
     h: 14.625,
   },
   {
     icon: "/images/social-instagram.svg",
     label: "Instagram",
+    href: "https://www.instagram.com/wideangu",
     w: 13.125,
     h: 13.125,
   },
   {
     icon: "/images/social-twitter.svg",
     label: "Twitter",
+    href: "#",
     w: 16.125,
     h: 13.147,
   },
-  { icon: "/images/social-email.svg", label: "Email", w: 14.625, h: 11.625 },
+  {
+    icon: "/images/social-email.svg",
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/company/106101745",
+    w: 14.625,
+    h: 11.625,
+  },
 ];
 
 const devices = [
@@ -191,7 +200,9 @@ function MobileFooter() {
           {socials.map((s) => (
             <a
               key={s.label}
-              href="#"
+              href={s.href}
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label={s.label}
               className="relative flex size-[36px] items-center justify-center rounded-[100px] transition-transform hover:scale-105"
               style={{
@@ -382,7 +393,9 @@ export default function Footer() {
             {socials.map((s) => (
               <a
                 key={s.label}
-                href="#"
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label={s.label}
                 className="relative flex size-[36px] items-center justify-center rounded-[100px] transition-transform hover:scale-105"
                 style={{
