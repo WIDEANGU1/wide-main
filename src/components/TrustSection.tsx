@@ -236,7 +236,7 @@ export default function TrustSection() {
                     <span
                       className="font-display whitespace-nowrap text-[32px] font-bold leading-[1.44] text-white lg:text-[43.981px]"
                     >
-                      $85,000
+                      ₦85,000
                     </span>
                   </div>
 
@@ -258,7 +258,7 @@ export default function TrustSection() {
                         letterSpacing: "1.3042px",
                       }}
                     >
-                      <span>Floor $40k</span>
+                      <span>Floor ₦40k</span>
                       <span>Your offer</span>
                     </div>
                   </div>
@@ -288,7 +288,7 @@ export default function TrustSection() {
                         letterSpacing: "1.6061px",
                       }}
                     >
-                      <span>Floor $40k</span>
+                      <span>Floor ₦40k</span>
                       <span>Your offer</span>
                     </div>
                   </div>
