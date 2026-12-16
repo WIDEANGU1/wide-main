@@ -285,7 +285,7 @@ export default function Footer() {
       {/* Decorative device mockups along the bottom */}
       <div
         aria-hidden
-        className="pointer-events-none absolute bottom-[-26px] left-[78.6px] hidden items-end gap-[83px] opacity-[0.34] xl:flex"
+        className="pointer-events-none absolute bottom-[-26px] left-1/2 hidden -translate-x-1/2 items-end gap-[83px] opacity-[0.34] xl:flex"
       >
         {devices.map((d) => (
           <Image
